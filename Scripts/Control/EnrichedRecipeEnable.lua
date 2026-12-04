@@ -17,5 +17,5 @@ function ReloadEnrichedRecipes()
     end
 end
 
-script.on_nth_tick(60 * 60 * 30, ReloadEnrichedRecipes) -- Run every half an hour, just in case
+script.on_nth_tick(60 * 60 * 5, ReloadEnrichedRecipes) -- Run every once in a while, just in case
 script.on_configuration_changed(ReloadEnrichedRecipes)
