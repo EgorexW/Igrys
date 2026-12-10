@@ -103,6 +103,10 @@ else
             if recipe_has_category(recipe, "recycling") then
                 recipe.auto_enrich = false
             end
+            -- Transport Drones request recipes are not real recipes: they never finish (energy 2^50).
+            if recipe_has_category(recipe, "transport-drone-request") then
+                recipe.auto_enrich = false
+            end
             if recipe.auto_enrich == false then
             else
                 if recipe.results then
