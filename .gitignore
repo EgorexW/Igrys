@@ -3,6 +3,7 @@
 
 # IDEs
 .idea/
+.ai/
 
 # Build artifacts
 Build.zip
