@@ -3,6 +3,7 @@ Version: 1.5.43
 Date: 2026-12-04
   Bugfixes:
     - Enriched science pack recipes now sync with their base recipes every 5 minutes instead of every 30 (on top of on tech researched or configuration changed)
+    - Science enhancer no longer lists never-finishing copies of Transport Drones request recipes (thanks hohounk)
 ---------------------------------------------------------------------------------------------------
 Version: 1.5.42
 Date: 2026-11-05
