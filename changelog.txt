@@ -3,6 +3,7 @@ Version: 1.5.44
 Date: 2026-12-30
   Bugfixes:
     - Diagonal inserter now shows its own icon in the power consumption screen (thanks LightChaosman)
+    - With Planetaris: Arig installed, recycling Magic Glass no longer gives free stone; both kinds of glass recycle into themselves again (thanks LightChaosman)
 ---------------------------------------------------------------------------------------------------
 Version: 1.5.43
 Date: 2026-12-11
