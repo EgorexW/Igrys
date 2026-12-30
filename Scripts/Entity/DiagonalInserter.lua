@@ -4,6 +4,7 @@ local diagonalInserter = table.deepcopy(data.raw["inserter"]["inserter"]) -- cop
 local graphicsPath = "__Igrys__/Assets/Entity/DiagonalInserter/"
 
 diagonalInserter.name = "diagonal-inserter"
+diagonalInserter.icon = "__Igrys__/Assets/Items/diagonal-inserter.png"
 diagonalInserter.minable = {mining_time = 0.1, result = "diagonal-inserter"}
 diagonalInserter.max_health = 175
 diagonalInserter.energy_per_movement = "8kJ"
